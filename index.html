@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nettyuh Socials</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/a2e0e6ad65.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- FLOATING SOCIAL SIDEBAR -->
+<div class="sidebar">
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#" onclick="copyDiscord()"><i class="fab fa-discord"></i></a>
+<a href="mailto:email@email.com"><i class="fas fa-envelope"></i></a>
+</div>
+
+<!-- HERO -->
+<section class="hero fade">
+<img src="images/avatar.png" class="avatar">
+<h1 id="typing"></h1>
+<p>Developer • Creator • Builder</p>
+</section>
+
+<!-- ABOUT -->
+<section class="about fade">
+<h2>About Me</h2>
+<p>hi im nettyuh im a very cool guy and im smart lol and i code</p>
+</section>
+
+<!-- SOCIAL CARDS -->
+<section class="socials fade">
+
+<div class="card">
+<i class="fab fa-instagram"></i>
+<h3>Instagram</h3>
+<a href="https://www.instagram.com/nettyuh/">Visit Profile</a>
+</div>
+
+<div class="card">
+<i class="fab fa-discord"></i>
+<h3>Discord</h3>
+<button onclick="copyDiscord()">Copy Username</button>
+</div>
+
+<div class="card">
+<i class="fas fa-envelope"></i>
+<h3>Email</h3>
+<a href="mailto:gunnel.joyful3l@icloud.com">Send Email</a>
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="projects fade">
+<h2>Projects</h2>
+
+<div class="project-grid">
+
+<div class="project">
+<img src="images/project1.gif">
+<h3>Project One</h3>
+</div>
+
+<div class="project">
+<img src="images/project2.png">
+<h3>Project Two</h3>
+</div>
+
+</div>
+</section>
+
+<!-- SIGNUP -->
+<section class="signup fade">
+<h2>Join Updates</h2>
+<input id="email" placeholder="Enter Email">
+<button onclick="signup()">Join</button>
+<p id="msg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
